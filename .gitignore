@@ -1,0 +1,49 @@
+# --- Secrets (most important) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# --- Python virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python bytecode and caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Packaging and build output ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- IntelliJ / PyCharm ---
+.idea/
+*.iml
+*.iws
+out/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Project-specific ---
+*.sqlite
+*.sqlite3
+*.db
+cache/
+.cache/
+data/raw/
+logs/
+*.log
